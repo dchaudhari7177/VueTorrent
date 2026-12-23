@@ -1,5 +1,29 @@
 # Changelog
 
+## [2.41.0](https://github.com/VueTorrent/VueTorrent/compare/v2.40.0...v2.41.0) (2026-12-23)
+
+
+### Features
+
+* allow custom navbar branding ([#3095](https://github.com/VueTorrent/VueTorrent/issues/3095)) ([bbe41d5](https://github.com/VueTorrent/VueTorrent/commit/bbe41d5f48f81f6897b3f043c34ee26897807eab))
+* allow removing individual active filters from the navbar ([#3106](https://github.com/VueTorrent/VueTorrent/issues/3106)) ([f78fcdf](https://github.com/VueTorrent/VueTorrent/commit/f78fcdf94b5dd76f7d6ee8e614989a60ec328ad7))
+* **Dashboard:** include right-clicked torrents in multi-selection ([#3105](https://github.com/VueTorrent/VueTorrent/issues/3105)) ([ae22e82](https://github.com/VueTorrent/VueTorrent/commit/ae22e822c1e1a47c11302bb7b5e33fe949160b1f))
+* ip+geo widget in sidebar ([#3107](https://github.com/VueTorrent/VueTorrent/issues/3107)) ([0f938a5](https://github.com/VueTorrent/VueTorrent/commit/0f938a5d330057821ed70c89f2aac04e6df9afaf))
+* PR warning message on tolgee removal from en.json ([#3099](https://github.com/VueTorrent/VueTorrent/issues/3099)) ([a6c75f8](https://github.com/VueTorrent/VueTorrent/commit/a6c75f80046bdf738a737a58f94d3dd4ee3abf08))
+* show effective share limit values ([#3101](https://github.com/VueTorrent/VueTorrent/issues/3101)) ([57ad4c2](https://github.com/VueTorrent/VueTorrent/commit/57ad4c29531c0ca42d3fad16a0215c741fc2d8dc))
+* **sidebar:** Split ratio and free space widgets, migrate legacy settings ([#3094](https://github.com/VueTorrent/VueTorrent/issues/3094)) ([d3747b5](https://github.com/VueTorrent/VueTorrent/commit/d3747b54a336825c8e45e811f2d2a2e0cf49e4fc))
+* support subcategories ([#3093](https://github.com/VueTorrent/VueTorrent/issues/3093)) ([93518ca](https://github.com/VueTorrent/VueTorrent/commit/93518cae90cb6cedfb420557f6d7d4f28e83a95c))
+
+
+### Bug Fixes
+
+* **Dashboard:** Size the torrent list to the visual viewport ([#3110](https://github.com/VueTorrent/VueTorrent/issues/3110)) ([85f35f4](https://github.com/VueTorrent/VueTorrent/commit/85f35f4190f4fab236ce596db820fb8019863439))
+* Display load error message after update ([#3104](https://github.com/VueTorrent/VueTorrent/issues/3104)) ([27fcbd5](https://github.com/VueTorrent/VueTorrent/commit/27fcbd578411966ba3e38c2366488bcddbc8dbce))
+* keep typed save path when category changes in manual mode ([#3014](https://github.com/VueTorrent/VueTorrent/issues/3014)) ([2f32f57](https://github.com/VueTorrent/VueTorrent/commit/2f32f57a62753136aa17956e33a308ea33959764))
+* migrate old share limit sorts ([#3103](https://github.com/VueTorrent/VueTorrent/issues/3103)) ([0ccb138](https://github.com/VueTorrent/VueTorrent/commit/0ccb1383edd5ec5103af4b344575e57334009038))
+* preserve category save path when switching to manual mode ([#3098](https://github.com/VueTorrent/VueTorrent/issues/3098)) ([90e9bea](https://github.com/VueTorrent/VueTorrent/commit/90e9bea68b93ba43d3f9109ff3b971d9efa08aa6))
+* **sidebar:** share a row between adjacent single-card widgets ([#3097](https://github.com/VueTorrent/VueTorrent/issues/3097)) ([ab90a05](https://github.com/VueTorrent/VueTorrent/commit/ab90a05e9fbecfada8ad08ea964be4b9d8c2e1f0))
+
 ## [2.40.0](https://github.com/VueTorrent/VueTorrent/compare/v2.39.0...v2.40.0) (2026-12-21)
 
 
